@@ -1,0 +1,162 @@
+{
+  "projects": [
+    {
+      "id": "labor-chat",
+      "name": "Labor Chat",
+      "platform": "bolt.new",
+      "status": "active",
+      "category": "legal-ai",
+      "description": "AI-powered legal consultation chatbot for employment law",
+      "technologies": ["React", "AI/LLM", "JavaScript"],
+      "url": "",
+      "localPath": "C:\\Users\\David\\labor-law-app",
+      "lastUpdated": "2025-01-16",
+      "priority": "high",
+      "nextSteps": [
+        "Migrate code to local environment",
+        "Integrate with centralized knowledge base",
+        "Add document upload functionality"
+      ]
+    },
+    {
+      "id": "david-esq-ai",
+      "name": "David Esq AI",
+      "platform": "Loveable",
+      "status": "active",
+      "category": "legal-ai",
+      "description": "Comprehensive AI legal advisor for various practice areas",
+      "technologies": ["React", "AI/LLM", "TypeScript"],
+      "url": "",
+      "localPath": "",
+      "lastUpdated": "2025-01-16",
+      "priority": "high",
+      "nextSteps": [
+        "Export code from Loveable",
+        "Set up local development environment",
+        "Integrate with other legal tools"
+      ]
+    },
+    {
+      "id": "coinfind-org",
+      "name": "CoinFind Organization",
+      "platform": "Loveable",
+      "status": "active",
+      "category": "business-crypto",
+      "description": "Cryptocurrency and business organization tool",
+      "technologies": ["React", "Crypto APIs", "TypeScript"],
+      "url": "",
+      "localPath": "",
+      "lastUpdated": "2025-01-16",
+      "priority": "medium",
+      "nextSteps": [
+        "Export and consolidate code",
+        "Add portfolio tracking features",
+        "Integrate with legal compliance tools"
+      ]
+    },
+    {
+      "id": "lendra-ai",
+      "name": "Lendra AI",
+      "platform": "Loveable",
+      "status": "active",
+      "category": "fintech-legal",
+      "description": "AI-powered lending and legal documentation system",
+      "technologies": ["React", "AI/LLM", "TypeScript"],
+      "url": "",
+      "localPath": "",
+      "lastUpdated": "2025-01-16",
+      "priority": "high",
+      "nextSteps": [
+        "Extract code from Loveable platform",
+        "Set up document generation pipeline",
+        "Integrate with legal knowledge base"
+      ]
+    },
+    {
+      "id": "soloai-law",
+      "name": "SoloAI Law",
+      "platform": "Firebase",
+      "status": "active",
+      "category": "practice-management",
+      "description": "Solo law practice management with AI assistance",
+      "technologies": ["React", "Firebase", "AI/LLM"],
+      "url": "",
+      "localPath": "",
+      "lastUpdated": "2025-01-16",
+      "priority": "high",
+      "nextSteps": [
+        "Clone Firebase project locally",
+        "Set up development environment",
+        "Integrate with other legal apps"
+      ]
+    },
+    {
+      "id": "home-cost-calculator",
+      "name": "Home Cost Calculator",
+      "platform": "Local",
+      "status": "completed",
+      "category": "financial-tool",
+      "description": "React app for calculating irrecoverable home ownership costs",
+      "technologies": ["React", "TypeScript", "Recharts", "Tailwind"],
+      "url": "http://localhost:5173",
+      "localPath": "C:\\Users\\David\\home-cost-calculator",
+      "lastUpdated": "2025-01-16",
+      "priority": "low",
+      "nextSteps": [
+        "Deploy to production",
+        "Add advanced features",
+        "Consider integration with legal apps"
+      ]
+    }
+  ],
+  "categories": {
+    "legal-ai": {
+      "name": "Legal AI Applications",
+      "description": "AI-powered legal consultation and advice tools",
+      "color": "#3b82f6"
+    },
+    "business-crypto": {
+      "name": "Business & Cryptocurrency",
+      "description": "Business management and cryptocurrency tools",
+      "color": "#f59e0b"
+    },
+    "fintech-legal": {
+      "name": "FinTech Legal",
+      "description": "Financial technology with legal compliance",
+      "color": "#10b981"
+    },
+    "practice-management": {
+      "name": "Practice Management",
+      "description": "Law firm and solo practice management tools",
+      "color": "#8b5cf6"
+    },
+    "financial-tool": {
+      "name": "Financial Tools",
+      "description": "Financial calculators and analysis tools",
+      "color": "#ef4444"
+    }
+  },
+  "platforms": {
+    "bolt.new": {
+      "name": "Bolt.new",
+      "exportMethod": "manual",
+      "notes": "Web-based development platform"
+    },
+    "Loveable": {
+      "name": "Loveable",
+      "exportMethod": "export",
+      "notes": "AI-powered development platform"
+    },
+    "Firebase": {
+      "name": "Firebase",
+      "exportMethod": "git",
+      "notes": "Google cloud platform with hosting"
+    },
+    "Local": {
+      "name": "Local Development",
+      "exportMethod": "direct",
+      "notes": "Already on local machine"
+    }
+  },
+  "lastUpdated": "2025-01-16T12:00:00Z"
+}
